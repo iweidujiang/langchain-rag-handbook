@@ -61,6 +61,9 @@ npm run start
 | 03 | 从单条 Prompt 到多步流水线：LangChain Chain + LCEL + Runnable 实战 | [`03-chain-and-lcel/`](./03-chain-and-lcel/) | ★★☆ |
 | 04 | 从会说到会做：LangChain Tool + Agent + ReAct 循环实战 | [`04-tools-and-agents/`](./04-tools-and-agents/) | ★★☆ |
 | 05 | 从一堆文档到可检索知识库：文本切分 + Embedding + 向量检索实战 | [`05-embeddings-and-vector-search/`](./05-embeddings-and-vector-search/) | ★★★ |
+| 06 | 从检索到回答：ChromaDB + Retriever + RAG 流水线实战 | [`06-chroma-and-rag/`](./06-chroma-and-rag/) | ★★★ |
+| 07 | 从单轮到多轮：对话记忆 + 上下文管理 + 追问改写实战 | [`07-conversation-memory/`](./07-conversation-memory/) | ★★★ |
+| 08 | 从问答到办事：RAG + Agent + 工具调用融合实战 | [`08-rag-agent-fusion/`](./08-rag-agent-fusion/) | ★★★ |
 
 ## 环境准备
 
