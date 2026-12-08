@@ -1,0 +1,22 @@
+{
+  "name": "08-rag-agent-fusion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAG + Agent 融合：知识库变成工具、路由与自主的取舍、带记忆与历史裁剪的多轮 Agent",
+  "scripts": {
+    "tool": "node src/rag-as-tool.mjs",
+    "router": "node src/router-vs-agent.mjs",
+    "memory": "node src/agent-memory.mjs"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.3.59",
+    "@langchain/core": "^0.3.0",
+    "@langchain/langgraph": "^0.2.74",
+    "@langchain/openai": "^0.3.0",
+    "chromadb": "^3.5.0",
+    "dotenv": "^16.4.0",
+    "langchain": "^0.3.37",
+    "zod": "^3.22.0"
+  }
+}
